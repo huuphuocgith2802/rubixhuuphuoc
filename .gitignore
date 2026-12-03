@@ -1,0 +1,12 @@
+# OS & Explorer metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs & dependencies
+*.log
+node_modules/
